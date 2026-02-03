@@ -12,3 +12,10 @@ export CROSS_COMPILE=i386-linux-
 ## Other dependencies
 
 Other dependencies are in Ubuntu packages. Just install what is missing.
+
+## Artifacts
+
+Untar with
+```
+tar -xJf
+```
