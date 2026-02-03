@@ -1,4 +1,4 @@
-## install toolchain                                                     
+## Install toolchain                                                     
 ```
 git clone -b master https://github.com/u-boot/u-boot.git                
 cd u-boot                                                               
@@ -9,4 +9,6 @@ export ARCH=x86
 export CROSS_COMPILE=i386-linux-              
 ```
 
-##
+## Other dependencies
+
+Other dependencies are in Ubuntu packages. Just install what is missing.
